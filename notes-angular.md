@@ -3,7 +3,7 @@ Protractor: pareil pour les tests fonctionnels (avec simulation sur navigateur)
 Angular.conf: fichier de configuration de l'appli angular (par défault, main.ts est le premier fichier lu par l'application)
 Polyfill: fichier JS qui permet d'émuler un comportement qui n'existe pas sur un navigateur 
 
-La plus petite app angualr possible est composée d'un module et d'un component 
+La plus petite app angular possible est composée d'un module et d'un component 
 Bootstraping = démarrage
 
 Penser à toujours regarder le decorator de la classe pour déterminer son role
@@ -16,3 +16,9 @@ Une directive est une classe avec un décorator directive qui pourra modifier le
 Un component est une directive avec du JS qui ne pourra modifier le DOM que d'UN seul template
 Un guard permet d'executer une action spécifique selon une route (style authentification)
 Un module est un ensemble de components et de fonctionnalités (modules découpables, indépendants, réutilisables..)
+Une interface: contrat / modèle à suivre
+
+Jusqu'à Angular 5, les applis (@injectable) devaient être déclarées dans le provider, soit dans l'app module si l'on veut l'utiliser partout, soit sur un module voire un seul components si l'on veut limiter son utilisation. Dans Angular 6, le singleton est déclaré avec l'attribut providedIn: 'root' (par exemple)
+
+Architecture:
+-core sert pour les components singleton
