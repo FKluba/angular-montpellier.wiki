@@ -17,8 +17,11 @@ Un component est une directive avec du JS qui ne pourra modifier le DOM que d'UN
 Un guard permet d'executer une action spécifique selon une route (style authentification)
 Un module est un ensemble de components et de fonctionnalités (modules découpables, indépendants, réutilisables..)
 Une interface: contrat / modèle à suivre
+Une directive, contrairement à un component, peut manipuler plusieurs DOM
 
 Jusqu'à Angular 5, les applis (@injectable) devaient être déclarées dans le provider, soit dans l'app module si l'on veut l'utiliser partout, soit sur un module voire un seul components si l'on veut limiter son utilisation. Dans Angular 6, le singleton est déclaré avec l'attribut providedIn: 'root' (par exemple)
 
 Architecture:
 -core sert pour les components singleton
+
+![](https://angular.io/generated/images/guide/architecture/overview2.png)
