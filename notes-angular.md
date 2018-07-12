@@ -21,7 +21,11 @@ Une directive, contrairement à un component, peut manipuler plusieurs DOM
 
 Jusqu'à Angular 5, les applis (@injectable) devaient être déclarées dans le provider, soit dans l'app module si l'on veut l'utiliser partout, soit sur un module voire un seul components si l'on veut limiter son utilisation. Dans Angular 6, le singleton est déclaré avec l'attribut providedIn: 'root' (par exemple)
 
+Lazy loading: charger un élément/module uniquement s'il est sollicité, l'import du module n'est plus nécessaire puisque c'est le router qui va le charger
+
 Architecture:
 -core sert pour les components singleton
+
+
 
 ![](https://angular.io/generated/images/guide/architecture/overview2.png)
